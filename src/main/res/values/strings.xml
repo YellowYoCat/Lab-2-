@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab2</string>
+    <string name="do_math">DO MATH</string>
+    <string name="random">Random</string>
+    <string name="random1">Random</string>
+    <string name="the_answer_will_appear_here">The answer will appear here</string>
+    <string name="input_number">Input Number</string>
+    <string name="Input_Number1">Input Number</string>
+</resources>
